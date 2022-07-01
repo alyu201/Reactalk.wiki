@@ -2,7 +2,6 @@
 <body>
 <!--StartFragment--><b style="font-weight:normal;" id="docs-internal-guid-a760153b-7fff-7b0a-01b1-0ff7ef011f8e"><div dir="ltr" style="margin-left:16.5pt;" align="left">
 
-# Composition
 Description | Voice command | Code
 -- | -- | --
 Variables (const, let, var) <br/> Defaults naming convention to camel | `Add constant <name>, Add text <value>` <br/> `Add variable <name>, Add text <value>` <br/> `Add let <name>, Add text <value>` | `const <name> = <value>;` <br/> `var <name> = <value>;` <br/> `let <name> = <value>;`
