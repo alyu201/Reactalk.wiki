@@ -17,6 +17,6 @@ Reactalk provides the following features:
 * Natural way of voicing commands with Natural Language Processing
 * Supports HTML, JS languages
 * Easy to learn set of voice commands
-  * Full set of commands available [here]()
+  * Full set of commands available [here](https://github.com/alyu201/Reactalk/wiki/Commands-documentation)
 
 ## 📚 Terminology
