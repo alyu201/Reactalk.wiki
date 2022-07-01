@@ -1,3 +1,11 @@
+**List of commands is available below:**
+
+➕ [Composition](#Composition) <br/>
+✏️ Editing <br/>
+📌 Navigation <br/>
+💡 System <br/>
+
+## Composition
 <html>
 <body>
 <!--StartFragment--><b style="font-weight:normal;" id="docs-internal-guid-a760153b-7fff-7b0a-01b1-0ff7ef011f8e"><div dir="ltr" style="margin-left:16.5pt;" align="left">
