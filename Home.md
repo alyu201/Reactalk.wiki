@@ -5,7 +5,7 @@
 
 ## 🚀 Getting started
 #### Requirements
-1. [Node](https://nodejs.org/en/)
+1. [Node v14.0](https://nodejs.org/en/) or above
 2. [VSCode](https://code.visualstudio.com/)
 4. [Sox v14.4.1](https://www.npmjs.com/package/sox) (for Windows users)
 3. Microphone (recommended)
