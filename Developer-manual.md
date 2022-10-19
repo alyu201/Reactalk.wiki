@@ -16,6 +16,7 @@ For developing new features or adding changes, refer to the following sections b
 Open the Reactalk extension codebase or repository, and ensure that you are in the root directory.
 
 <img width="449" alt="image" src="https://user-images.githubusercontent.com/90686755/196587857-016b7721-ef42-42e5-95dc-dfe8794a93bc.png">
+
 > (Note: If you can see ‘node_modules’ within the first folder level as shown in the File explorer in the screenshot, then you have set it up correctly).
 
 ## Step 2: Build and run Reactalk
