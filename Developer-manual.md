@@ -29,6 +29,7 @@ To build and run the Reactalk extension, press F5.
 Click ‘Cancel’ and press F5 again. 
 
 **The main idea is that a separate VSCode window should appear as shown below (Extension Development Host window):**
+
 <img width="452" alt="image" src="https://user-images.githubusercontent.com/90686755/196587962-1da18322-5f3d-475c-b184-c21236c69376.png">
 
 ## Step 3: Open VSCode Command Palette
@@ -63,6 +64,7 @@ To close the dev environment, simply close the popup Extension Development Host 
 Open the Reactalk extension codebase or repository, and ensure that you are in the root directory.
 
 <img width="449" alt="image" src="https://user-images.githubusercontent.com/90686755/196588711-39691b97-6c67-41e6-b0d4-87d9b2fa6a44.png">
+
 > (Note: If you can see ‘node_modules’ within the first folder level as shown in the File explorer in the screenshot, then you have set it up correctly)
 
 ## Step 2: extension.ts
@@ -79,6 +81,7 @@ To build and run the Reactalk extension, press F5.
 Click ‘Cancel’ and press F5 again. 
 
 **The main idea is that a separate VSCode window should appear as shown below (Extension Development Host window):**
+
 <img width="452" alt="image" src="https://user-images.githubusercontent.com/90686755/196589022-571f3e32-0917-4c29-89bd-989d34e4feb2.png">
 
 ## Step 4: Setup test file
