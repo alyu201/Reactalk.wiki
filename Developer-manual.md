@@ -23,6 +23,7 @@ Open the Reactalk extension codebase or repository, and ensure that you are in t
 To build and run the Reactalk extension, press F5.
 (Note if it doesn’t work, press F5 again and this warning should appear)
 
+
 <img width="214" alt="image" src="https://user-images.githubusercontent.com/90686755/196587939-172a8338-af18-4cc0-aa85-a1d8e7cc7836.png">
 
 Click ‘Cancel’ and press F5 again. 
