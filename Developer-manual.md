@@ -3,7 +3,7 @@ Reactalk was design to be a prototype with only the basic commands required for 
 For developing new features or adding changes, refer to the following sections below for more information on development and testing.
 
 IMPORTANT:
-These instructions assume the project has been setup according to the Setup and run Reactalk for development section in the README.md.
+These instructions assume the project has been setup according to the Setup and run Reactalk for development section in the [README.md](https://github.com/alyu201/Reactalk/readme).
 
 
 
