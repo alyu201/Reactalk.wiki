@@ -14,12 +14,14 @@ For developing new features or adding changes, refer to the following sections b
 # Developing and testing with Google Speech API service enabled
 ## Step 1: Reactalk codebase
 Open the Reactalk extension codebase or repository, and ensure that you are in the root directory.
+
 <img width="449" alt="image" src="https://user-images.githubusercontent.com/90686755/196587857-016b7721-ef42-42e5-95dc-dfe8794a93bc.png">
 > (Note: If you can see ‘node_modules’ within the first folder level as shown in the File explorer in the screenshot, then you have set it up correctly).
 
 ## Step 2: Build and run Reactalk
 To build and run the Reactalk extension, press F5.
 (Note if it doesn’t work, press F5 again and this warning should appear)
+
 <img width="214" alt="image" src="https://user-images.githubusercontent.com/90686755/196587939-172a8338-af18-4cc0-aa85-a1d8e7cc7836.png">
 
 Click ‘Cancel’ and press F5 again. 
@@ -42,6 +44,7 @@ An options list of commands should appear. Please choose the **Start Reactalk** 
 
 ## Step 5: Start speaking
 The extension has now started and you may begin using Reactalk. To start speaking, click the **Start Reactalk** button.
+
 <img width="304" alt="image" src="https://user-images.githubusercontent.com/90686755/196588202-e8a496dc-a9a9-40d8-919b-2f25c22741ae.png">
 
 <img width="244" alt="image" src="https://user-images.githubusercontent.com/90686755/196588210-742a7b83-93c9-46c5-bd9b-51cce79351cd.png">
@@ -56,6 +59,7 @@ To close the dev environment, simply close the popup Extension Development Host 
 # Developing and testing with Google Speech API service disabled
 ## Step 1: Reactalk codebase
 Open the Reactalk extension codebase or repository, and ensure that you are in the root directory.
+
 <img width="449" alt="image" src="https://user-images.githubusercontent.com/90686755/196588711-39691b97-6c67-41e6-b0d4-87d9b2fa6a44.png">
 > (Note: If you can see ‘node_modules’ within the first folder level as shown in the File explorer in the screenshot, then you have set it up correctly)
 
@@ -67,6 +71,7 @@ Navigate to and open src/extension.ts. In `extension.ts`, go to line 43 and chan
 ## Step 3: Build and run Reactalk
 To build and run the Reactalk extension, press F5.
 (Note if it doesn’t work, press F5 again and this warning should appear)
+
 <img width="214" alt="image" src="https://user-images.githubusercontent.com/90686755/196588923-b0dbab3d-3606-43c3-9eb9-189adb7887ab.png">
 
 Click ‘Cancel’ and press F5 again. 
@@ -89,11 +94,13 @@ This should open up the Command Palette of VSCode.
 
 ## Step 6: Execute the Process Command command
 An options list of commands should appear. Please choose the **Process Command** option.
+
 <img width="393" alt="image" src="https://user-images.githubusercontent.com/90686755/196589187-f22a7982-c21c-4279-b06c-8fc6a5adcc4c.png">
 
 
 ## Step 7: Command execution results
 You should now see the results given by executing the command. In this example, the `add element container` command was executed.
+
 <img width="452" alt="image" src="https://user-images.githubusercontent.com/90686755/196589262-e403c43e-a842-49bb-917f-d1eea6703a58.png">
 
 
@@ -102,6 +109,7 @@ An info dialogue popup will also be shown at the bottom right corner of VSCode w
 <img width="323" alt="image" src="https://user-images.githubusercontent.com/90686755/196589287-42d98977-d8f3-40da-b698-1777d41835ab.png">
 
 If an error occurred with executing the command at test, an error message will be displayed.
+
 <img width="422" alt="image" src="https://user-images.githubusercontent.com/90686755/196589312-b1a53c98-2f43-404c-aeff-b97614352a25.png">
 
 Along with an error message in the bottom right corner popup.
